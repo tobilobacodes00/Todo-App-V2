@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+
+body {
+  @apply bg-gradient-to-r from-green-600 via-green-400 to-green-800;
+  font-family: 'Quicksand', sans-serif;
+}
+
