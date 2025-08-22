@@ -43,6 +43,8 @@ const NoteForm = ({ notes, setNotes }) => {
             description: '',
             time: '' // store readable date & time
         })
+
+         setIsFormVisible(false);
        }
 
     return ( 
